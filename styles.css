@@ -1,0 +1,77 @@
+/* Simple styles for Jumia clone */
+:root{
+    --bg: #fbfbf5;
+    --card: #ecf0de;
+    --accent: #ffcc00;
+    --muted: #666;
+}
+
+*{box-sizing: border-box}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    margin: 0;
+    padding: 24px;
+    color: #222;
+}
+
+.container{
+    max-width: 640px;
+    margin: 24px auto;
+    background: var(--card);
+    padding: 18px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+h1{
+    margin: 0 0 12px 0;
+    font-size: 20px;
+}
+
+.item-input{
+    width: calc(100% - 110px);
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.add-btn{
+    padding: 10px 14px;
+    background: var(--accent);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.display{
+    margin-top: 16px;
+}
+
+.display p{
+    margin: 8px 0;
+    padding: 10px;
+    background: #fbfbfb;
+    border: 1px solid #eee;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-actions button{
+    margin-left: 6px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #ffd54f;
+}
+
+.small-muted{
+    color: var(--muted);
+    font-size: 12px;
+}
